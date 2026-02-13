@@ -1,0 +1,255 @@
+@import url('https://fonts.cdnfonts.com/css/jotia');
+/* =========================
+   GLOBAL RESET
+========================= */
+* {
+  box-sizing: border-box;
+  font-family: Optima, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+/* =========================
+   BACKGROUND
+========================= */
+.app {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #5c0632, #7a0c45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+  background: #f7f3f5;
+  width: 90%;
+  max-width: 380px;
+  padding: 36px 28px;
+  border-radius: 26px;
+  text-align: center;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo {
+  width: 200px; /* enlarged */
+  margin-bottom: 22px;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+/* =========================
+   TITLE
+========================= */
+.title {
+  color: #5c0632;
+  font-size: 24px; /* slightly larger for elegance */
+  margin-bottom: 30px;
+  font-weight: 300; /* Light weight for Jotia Light */
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  letter-spacing: 0.5px; /* ← Optional: adds elegance */
+}
+
+/* =========================
+   INPUT FIELDS
+========================= */
+.field {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 28px; /* ← space between icon and (phone-wrap or password-wrap) */
+  border-bottom: 1.5px solid #7a0c45;
+  padding: 12px 0;
+  margin-bottom: 22px;
+}
+
+/* =========================
+   SVG ICONS
+========================= */
+.icon {
+  width: 18px;
+  height: 18px;
+  fill: #7a0c45;
+  flex-shrink: 0;
+  align-self: center;
+  transform: translateX(13px);
+}
+
+/* =========================
+   PHONE INPUT
+========================= */
+.phone-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* ← MUST be same */
+  flex: 1;
+}
+
+/* COUNTRY SELECT (MODERNIZED) */
+.country {
+  border: 1.5px solid #7a0c45;
+  background: transparent;
+  font-size: 13px; /* ← reduce from 14px */
+  font-weight: 600; /* ← ADD bold text */
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  color: #7a0c3a;
+  padding: 4px 8px; /* ← reduce padding (was 6px 10px) */
+  margin: 0;
+  outline: none;
+  appearance: none;
+  border-radius: 4px; /* ← smaller radius (was 6px) */
+  cursor: pointer;
+}
+
+/* Optional: hover state */
+.country:hover {
+  background: rgba(122, 12, 58, 0.05); /* subtle hover effect */
+}
+
+/* Optional: focus state */
+.country:focus {
+  border-color: #5c0632; /* darker border on focus */
+}
+
+/* INPUT */
+.field input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 15px;
+  outline: none;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  min-width: 0; /* ADD THIS - prevents flex overflow */
+}
+
+.spacer {
+  width: 60px; /* approximate width of "PH +63" - adjust as needed */
+  flex-shrink: 0;
+}
+
+.divider {
+  width: 1px; /* super thin, clean look */
+  height: 20px;
+  background-color: #7a0c45;
+  flex-shrink: 0;
+}
+.field:has(.password-wrap) .icon {
+  margin-left: 2px;
+}
+.password-wrap {
+  display: flex;
+  align-items: center;
+  gap: 6px; /* ← MUST be same */
+  flex: 1;
+}
+/* =========================
+   FORGOT PASSWORD
+========================= */
+.forgot {
+  font-size: 13px;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  color: #7a0c45;
+  margin-bottom: 26px;
+  cursor: pointer;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  background: #5c0632;
+  color: white;
+  font-size: 15px;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+/* =========================
+   JOIN
+========================= */
+.join {
+  font-size: 13px;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  margin-top: 18px;
+  color: #555;
+}
+
+.join span {
+  color: #7a0c45;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =========================
+   WELCOME SCREEN
+========================= */
+.welcome {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #5c0632, #7a0c45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+.welcome h1 {
+  font-size: 42px;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  letter-spacing: 1px;
+  animation: slideUp 1s ease forwards;
+}
+
+.welcome p {
+  margin-top: 12px;
+  font-size: 18px;
+  font-family: 'Jotia', serif; /* ← ADD THIS */
+  opacity: 0;
+  animation: fadeIn 1s ease forwards;
+  animation-delay: 0.8s;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}

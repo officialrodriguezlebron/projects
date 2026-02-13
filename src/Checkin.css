@@ -1,0 +1,287 @@
+@import url('https://fonts.cdnfonts.com/css/jotia');
+
+/* =========================
+   CHECK-IN PAGE LAYOUT
+========================= */
+.checkin-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  font-family: 'Jotia', serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* =========================
+   HEADER
+========================= */
+.checkin-header {
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.checkin-header .header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.checkin-header .header-logo {
+  width: 140px;
+  height: auto;
+  cursor: pointer;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.checkin-hero {
+  position: relative;
+  height: 280px;
+  background: linear-gradient(135deg, #5c0632 0%, #7a0c45 50%, #8b1656 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.4;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 1400px;
+  width: 100%;
+  padding: 0 32px;
+  color: white;
+}
+
+.checkin-main-title {
+  font-family: 'Jotia', serif;
+  font-size: 48px;
+  font-weight: 300;
+  margin: 0 0 16px 0;
+  letter-spacing: -0.5px;
+  color: white;
+}
+
+.checkin-subtitle {
+  font-family: 'Jotia', serif;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 800px;
+  opacity: 0.95;
+}
+
+/* =========================
+   MAIN FORM SECTION
+========================= */
+.checkin-main {
+  flex: 1;
+  max-width: 1400px;
+  width: 100%;
+  margin: -60px auto 60px;
+  padding: 0 32px;
+  position: relative;
+  z-index: 10;
+}
+
+.checkin-form-container {
+  background: white;
+  border-radius: 16px;
+  padding: 50px 60px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+  font-family: 'Jotia', serif;
+  font-size: 32px;
+  font-weight: 300;
+  color: #1a1a1a;
+  margin: 0 0 40px 0;
+  letter-spacing: -0.5px;
+}
+
+/* =========================
+   FORM GRID
+========================= */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  font-family: 'Jotia', serif;
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 400;
+}
+
+.form-input {
+  font-family: 'Jotia', serif;
+  font-size: 15px;
+  padding: 14px 16px;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+  background: white;
+  transition: all 0.2s ease;
+  outline: none;
+}
+
+.form-input:focus {
+  border-color: #5c0632;
+  box-shadow: 0 0 0 3px rgba(92, 6, 50, 0.1);
+}
+
+.form-input::placeholder {
+  color: #999;
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+.error-message {
+  font-family: 'Jotia', serif;
+  font-size: 14px;
+  color: #d32f2f;
+  background: #ffebee;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #d32f2f;
+}
+
+/* =========================
+   SUBMIT BUTTON
+========================= */
+.checkin-submit-btn {
+  background: #5c0632;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 16px 48px;
+  font-family: 'Jotia', serif;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  float: right;
+  box-shadow: 0 4px 16px rgba(92, 6, 50, 0.2);
+  margin-top: -10px; /* ← ADD THIS to raise it up */
+}
+.checkin-submit-btn:hover:not(:disabled) {
+  background: #7a0c45;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 24px rgba(92, 6, 50, 0.3);
+}
+
+.checkin-submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.checkin-submit-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.checkin-footer {
+  background: white;
+  border-top: 1px solid #e0e0e0;
+  padding: 30px 32px;
+  margin-top: auto;
+}
+
+.footer-text {
+  font-family: 'Jotia', serif;
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+  margin: 0 0 16px 0;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-link {
+  font-family: 'Jotia', serif;
+  font-size: 13px;
+  color: #666;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: #5c0632;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .checkin-hero {
+    height: 220px;
+  }
+
+  .checkin-main-title {
+    font-size: 36px;
+  }
+
+  .checkin-subtitle {
+    font-size: 14px;
+  }
+
+  .checkin-main {
+    margin-top: -40px;
+    padding: 0 20px;
+  }
+
+  .checkin-form-container {
+    padding: 30px 24px;
+  }
+
+  .form-title {
+    font-size: 24px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .checkin-submit-btn {
+    width: 100%;
+    float: none;
+  }
+
+  .footer-links {
+    gap: 12px;
+  }
+}
